@@ -17,10 +17,10 @@ h1 { font-size: 20pt; margin: 0 0 2px 0; color: var(--accent); }
 .intro b { color: var(--accent); }
 h2 { font-size: 13pt; margin: 7px 0 6px 0; padding-bottom: 2px; border-bottom: 2px solid var(--accent); color: var(--accent); }
 h2 small { font-weight: 400; color: var(--muted); font-size: 9.5pt; margin-left: 8px; }
-.script { border: 1px solid var(--line); border-radius: 6px; padding: 9px 14px 10px; font-size: 15pt; line-height: 1.42; margin-bottom: 8px; break-inside: avoid; }
+.script { border: 1px solid var(--line); border-radius: 6px; padding: 9px 14px 10px; font-size: 13.5pt; line-height: 1.42; margin-bottom: 8px; break-inside: avoid; }
 .script p { margin: 0 0 10px 0; }
 .script p:last-child { margin-bottom: 0; }
-.script h3 { font-size: 14pt; margin: 0 0 2px 0; color: var(--accent); }
+.script h3 { font-size: 13pt; margin: 0 0 2px 0; color: var(--accent); }
 .blank { display: inline-block; border-bottom: 1.5px solid var(--ink); width: 60px; height: 20px; }
 .q { margin: 22px 0 0 0; }
 .q .t { font-weight: 700; }
@@ -43,7 +43,7 @@ KIDS = [
           ["I am doing Mission 8, Tangled, and Mission 9, Research Platform, for 60 points.",
            "At the front, I have a passive attachment that scoops up to lift the research platform. On the right, I have an active arm that lifts the vine for Tangled. On the left, I have a catcher to catch the seed.",
            "Next is Noah."])]),
- dict(name="Lucas", row="design", split=True,
+ dict(name="Lucas", row="design",
   inno=["What if we could use a sensor to count how many salamanders cross each year?",
         "We learned that TRCA's cameras can't always tell if a salamander turns back. We measured the real tunnel and made a sketch of it. The real tunnel is wet and has dirt in it, so our sensors have to stay dry. We decided to use an M5Stack and a ToF distance sensor looking down to track salamanders passing through. We put the sensor on top because if it is on the ground, the salamander would get scared and run away.",
         "Next, Victor will talk about how we created it."],
@@ -95,7 +95,16 @@ KIDS = [
         "We sent them letters with our questions, then we showcased our project and got some feedback. Dr. Ruppert mentioned that if a salamander moves along the side of the tunnel, the sensors may not detect it. His feedback showed us we were right to add more sensors. Also, if there are other animals, the sensor may think they are salamanders. So we tuned our ToF sensor to look for a salamander's height.",
         "By counting the salamanders that go through, we can help the experts prove if the tunnels really work, and help save salamanders' lives. So remember: the Jefferson Salamander is endangered in Ontario, and our sensors can help keep them safe. Thank you!"],
   qs=["Who did you share your idea with?", "What did you learn from them?", "How could your solution help people?"],
-  robot=None),
+  robot=[("Missions 7 and 13",
+          ["I am doing Mission 7, Humongous Fungus, for 20 points, and Mission 13, Keystone Species, for 30 points.",
+           "I have an active claw that extends the mycelium. On the right, I have a dumper that dumps the keystone species onto the platform and raises the trees.",
+           "We tried many designs for the dumper. In the end, we chose a flat piece, and it works very well."]),
+         ("Testing and closing",
+          ["Now for our testing. Our testing goal is for each run to work 4 out of 5 times.",
+           "Sometimes the robot is not that accurate. The wheels slip, or the robot doesn't reach our target.",
+           "Through testing, we find these problems and make them happen less.",
+           "When the wheels slipped, we slowed the robot down. When it missed the target, we lined up against the wall first.",
+           "(I count: \"1, 2, 3!\" Then our whole team says together: \"Thank you, judges!\")"])]),
 ]
 
 def esc(s):
@@ -103,6 +112,12 @@ def esc(s):
 
 def paras(ps):
     return "".join(f"<p>{esc(p)}</p>" for p in ps)
+
+def merged(ps):
+    # One flowing paragraph per card; only a short hand-off or team note stays on its own line.
+    if len(ps) > 1 and (len(ps[-1]) < 60 or ps[-1].startswith("(")):
+        return [" ".join(ps[:-1]), ps[-1]]
+    return [" ".join(ps)]
 
 def lines(n):
     return '<div class="lines">' + '<div class="l"></div>' * n + "</div>"
@@ -114,7 +129,7 @@ def sheet(k):
         sub = "Practice talking to the judges about our project and our robot."
         intro = ('The judges will listen to <b>two talks</b>: our Innovation Project and our Robot Design. '
                  '<b>Practice both out loud</b> this week so you know your parts well.')
-        card = lambda c: f'<div class="script"><h3>{esc(c[0])}</h3>{paras(c[1])}</div>'
+        card = lambda c: f'<div class="script"><h3>{esc(c[0])}</h3>{paras(merged(c[1]))}</div>'
         # A second robot card that does not fit on the front goes to the top of the back page.
         front = k["robot"][:1] if k.get("split") else k["robot"]
         back = k["robot"][1:] if k.get("split") else []
@@ -140,7 +155,7 @@ def sheet(k):
 <div class="meta"><span>Date: </span></div>
 <div class="intro">{intro}</div>
 <h2>My Innovation Project Part <small>Judges call this &ldquo;{k['row']}&rdquo;</small></h2>
-<div class="script">{paras(k['inno'])}</div>
+<div class="script">{paras(merged(k['inno']))}</div>
 {robot}
 <h2 class="{'after' if k.get('split') else 'break'}">My Practice and Questions <small>{tag}</small></h2>
 <div class="q"><div class="t">1. Judges may ask questions like these about our Innovation Project. Write your answer to each one, then practice saying it out loud.</div>{subqs}</div>

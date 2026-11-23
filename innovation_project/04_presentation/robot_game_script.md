@@ -4,8 +4,6 @@ JoyRobots Excavators · full script in speaking order.
 
 Noah → Lucas → Victor → Wilson → Lucas → Jayden → Noah → Kayden
 
-> **Note: Kayden's part is not in yet.** Kayden goes last, after Noah, and Noah's hand-off already links to him. Kayden still needs to write his robot mission part. When it is ready, add it as section 8, and end it with "Thank you, judges, for listening!".
-
 ---
 
 ## 1. Noah · Our robot
@@ -81,3 +79,31 @@ For Window to the Past, I have a scoop on the left to catch the seed, and a pass
 For Forest Elder, I have an active arm on the right that grabs the seed and ties the support around the post.
 
 Last is Kayden.
+
+---
+
+## 8. Kayden · Missions 7 and 13, testing and closing
+
+**Missions 7 and 13**
+
+I am doing Mission 7, Humongous Fungus, for 20 points, and Mission 13, Keystone Species, for 30 points.
+
+I have an active claw that extends the mycelium. On the right, I have a dumper that dumps the keystone species onto the platform and raises the trees.
+
+We tried many designs for the dumper. In the end, we chose a flat piece, and it works very well.
+
+**Testing**
+
+Now for our testing. Our testing goal is for each run to work 4 out of 5 times.
+
+Sometimes the robot is not that accurate. The wheels slip, or the robot doesn't reach our target.
+
+Through testing, we find these problems and make them happen less.
+
+When the wheels slipped, we slowed the robot down. When it missed the target, we lined up against the wall first.
+
+**Closing**
+
+Kayden counts: "1, 2, 3!"
+
+The whole team says together: "Thank you, judges!"
