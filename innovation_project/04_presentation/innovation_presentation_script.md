@@ -302,7 +302,7 @@ Homework questions:
 
 ### Polished paragraph (draft 8)
 
-> What happens when your invention does not work the first time? That happened to us. At first, we thought of using a motion sensor, but it looks for body heat and salamanders are cold-blooded, so it would not work. So we chose the ToF sensor, but our 3D printed salamander was a bit short and the sensor detected nothing. It also only detects a small spot, so we added more sensors. After many tests, we were able to consistently find the salamander. We also improved our design after an expert at TRCA, Dr. Ruppert, told us the tunnel must stay dark, cool and damp. Our sensors work in the dark, so they can add to what his cameras see. Now off to Kayden to tell you how we shared our project.
+> What happens when your invention does not work the first time? That happened to us. At first, we thought of using a motion sensor, but it looks for body heat and salamanders are cold-blooded, so it would not work. So we chose the ToF sensor, but our 3D printed salamander was a bit short and the sensor detected nothing. It also only detects a small spot, so we added more sensors. After many tests, we were able to consistently find the salamander. We also improved our design after an expert at TRCA, Dr. Ruppert, told us the tunnel are dark. Our sensors work in the dark, so they can detect the Jefferson Salamanders in the dark. Now off to Kayden to tell you how we shared our project.
 
 **What changed:**
 
@@ -391,7 +391,7 @@ Homework questions:
 
 ## Full script (assembled)
 
-The joined script is in [full-script.md](full-script.md). It is built from the six kid script files, so when a kid's script changes, update full-script.md too.
+The joined Innovation Project script is in [innovation_script.md](innovation_script.md). It is built from the six kid script files, so when a kid's script changes, update innovation_script.md too. [full-script.md](full-script.md) joins both parts (Innovation Project and Robot Game) and is rebuilt from innovation_script.md and robot_game_script.md.
 
 Word counts are from the current drafts. Seconds are an estimate at 130 words a minute; time the kids for real.
 
