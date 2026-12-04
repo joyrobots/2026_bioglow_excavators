@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Innovation Project Scavenger Hunt</title>
+<style>
+  @page { size: Letter; margin: 9mm 14mm 8mm 14mm; }
+  :root {
+    --ink: #1a1a1a;
+    --accent: #1f6f3f;
+    --soft: #e8f3ec;
+    --line: #9aa3ab;
+    --muted: #555;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 10.5pt;
+    line-height: 1.28;
+    margin: 0;
+  }
+
+  .brand {
+    font-size: 8.5pt;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1px;
+  }
+  h1 {
+    font-size: 19pt;
+    margin: 0 0 2px 0;
+    color: var(--accent);
+  }
+  .sub {
+    font-size: 10.2pt;
+    color: var(--muted);
+    margin: 0 0 5px 0;
+  }
+
+  .meta {
+    display: flex;
+    gap: 16px;
+    margin: 3px 0 7px 0;
+    font-weight: 600;
+  }
+  .meta span {
+    flex: 1;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: 2px;
+  }
+
+  .intro {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    padding: 6px 10px;
+    font-size: 9.8pt;
+    margin-bottom: 7px;
+  }
+  .intro b { color: var(--accent); }
+  .intro ul {
+    margin: 2px 0 0 0;
+    padding-left: 18px;
+  }
+  .intro li { margin: 1px 0; }
+
+  h2 {
+    font-size: 12pt;
+    margin: 6px 0 6px 0;
+    padding-bottom: 2px;
+    border-bottom: 2px solid var(--accent);
+    color: var(--accent);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+  h2 small {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 9pt;
+  }
+
+  .card {
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    padding: 7px 10px 8px 10px;
+    margin-bottom: 8px;
+    page-break-inside: avoid;
+  }
+  .card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .card-title {
+    font-weight: 700;
+    font-size: 10.5pt;
+  }
+  .card-num {
+    color: var(--accent);
+    margin-right: 3px;
+  }
+  .hint {
+    font-size: 9pt;
+    color: var(--muted);
+    font-style: italic;
+    margin: 2px 0 3px 0;
+  }
+
+  .row {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 28px;
+    margin-top: 2px;
+  }
+  .row .lbl {
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1px solid var(--line);
+    height: 18px;
+  }
+  .blank.s { width: 80px; }
+  .blank.grow { flex: 1; }
+
+  .lines .l {
+    border-bottom: 1px solid var(--line);
+    height: 30px;
+  }
+
+  .cb {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1.5px solid var(--ink);
+    border-radius: 2px;
+    vertical-align: -2px;
+    margin-right: 5px;
+  }
+
+  .wrapup {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    padding: 7px 10px 8px 10px;
+    margin-top: 6px;
+    page-break-inside: avoid;
+  }
+  .wrapup-title {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 10.5pt;
+    margin-bottom: 2px;
+  }
+  .bonus-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    font-size: 9.5pt;
+    margin-top: 6px;
+  }
+  .bonus-list span { white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<div class="brand">JoyRobots Excavators &nbsp;|&nbsp; Team #65536 &nbsp;|&nbsp; Competition Day Activity</div>
+<h1>Innovation Project Scavenger Hunt</h1>
+<p class="sub">Walk the pits in pairs, talk to other teams, and discover their Innovation Projects!</p>
+
+<div class="meta">
+  <span>Partner 1: </span>
+  <span>Partner 2: </span>
+</div>
+
+<div class="intro">
+  <b>How to play in pairs:</b>
+  <ul>
+    <li><b>Stick together</b> and visit a <b>different team</b> for each box (no repeats!).</li>
+    <li><b>Take turns:</b> one partner asks the question while the other writes &mdash; then switch at the next pit!</li>
+    <li><b>Say hello first:</b> &ldquo;Hi! We are JoyRobots Excavators. Can we hear about your Innovation Project?&rdquo;</li>
+  </ul>
+</div>
+
+<h2>Find 4 Innovation Projects <small>Core Values: Discovery, Innovation &amp; Gracious Professionalism</small></h2>
+
+<div class="card">
+  <div class="card-head">
+    <div class="card-title"><span class="card-num">1.</span> Find a team solving a problem you hadn&rsquo;t thought of before.</div>
+  </div>
+  <div class="hint">Hint: Ask &ldquo;What problem did your team pick, and why is it important?&rdquo;</div>
+  <div class="row"><span class="lbl">Team Name:</span><span class="blank grow"></span><span class="lbl">Team #:</span><span class="blank s"></span></div>
+  <div class="row"><span class="lbl">Their problem:</span><span class="blank grow"></span></div>
+  <div class="lines"><div class="l"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div class="card-title"><span class="card-num">2.</span> Find a team with a cool model, prototype, or demo to show you.</div>
+  </div>
+  <div class="hint">Hint: Ask &ldquo;How does your solution work? Can we see your model or demo?&rdquo;</div>
+  <div class="row"><span class="lbl">Team Name:</span><span class="blank grow"></span><span class="lbl">Team #:</span><span class="blank s"></span></div>
+  <div class="row"><span class="lbl">How it works:</span><span class="blank grow"></span></div>
+  <div class="lines"><div class="l"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div class="card-title"><span class="card-num">3.</span> Find a team that talked to an expert or improved their idea after testing.</div>
+  </div>
+  <div class="hint">Hint: Ask &ldquo;Who helped you with your project, and what did you change after?&rdquo;</div>
+  <div class="row"><span class="lbl">Team Name:</span><span class="blank grow"></span><span class="lbl">Team #:</span><span class="blank s"></span></div>
+  <div class="row"><span class="lbl">Expert &amp; change:</span><span class="blank grow"></span></div>
+  <div class="lines"><div class="l"></div></div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div class="card-title"><span class="card-num">4.</span> Find a team with a creative way of sharing their project.</div>
+  </div>
+  <div class="hint">Hint: Ask &ldquo;How do you present your project? A skit, poster, song, or something else?&rdquo;</div>
+  <div class="row"><span class="lbl">Team Name:</span><span class="blank grow"></span><span class="lbl">Team #:</span><span class="blank s"></span></div>
+  <div class="row"><span class="lbl">How they share it:</span><span class="blank grow"></span></div>
+  <div class="lines"><div class="l"></div></div>
+</div>
+
+<div class="wrapup">
+  <div class="wrapup-title">Bonus Pair Challenges &mdash; Check off as you go!</div>
+  <div class="bonus-list">
+    <span><span class="cb"></span>Told another team about our Innovation Project</span>
+    <span><span class="cb"></span>Said &ldquo;Good luck!&rdquo; to 3 teams</span>
+  </div>
+</div>
+
+</body>
+</html>
